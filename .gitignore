@@ -1,0 +1,6 @@
+ml-env/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+week01-02_titanic/data/
